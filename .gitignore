@@ -1,0 +1,25 @@
+# FreeCAD temporary and backup files
+*.pyc
+*.fcstd1
+*.FCStd1
+*.fcstd2
+*.FCStd2
+*.FCStd~
+*.FCBak
+*.FCMacro
+*.FCMacro~
+# FreeCAD configuration files that might be local
+User.cfg
+system.cfg
+# CMake related files if building FreeCAD or a workbench
+CMakeCache.txt
+CMakeFiles/
+CPackConfig.cmake
+install_manifest.txt
+# Other common temporary files
+*~
+*.bak
+*.log
+*.tmp
+# VS Code specific files (if using VS Code)
+.vscode/
